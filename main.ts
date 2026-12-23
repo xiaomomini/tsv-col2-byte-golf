@@ -1,1 +1,1 @@
-s=require('fs'),f='/input/'+s.readdirSync('/input'),m=s=>s.split`\t`[1]?.replace(/\d+/g,m=>m.padStart(99,0)),s.writeFileSync(f.replace(/in/g,'out'),(s.readFileSync(f)+'').split`\n`.sort((a,b)=>m(a)<m(b)?-1:m(a)>m(b)).join`\n`)
+s=require('fs'),p='/input/'+s.readdirSync('/input'),k=s=>s.split('\t')[1]?.replace(/\d+/g,m=>m.padStart(99,0)),s.writeFileSync(p.replace(/in/g,'out'),s.readFileSync(p,'utf8').split('\n').sort((a,b)=>(k(a)>k(b))-(k(a)<k(b))).join('\n'))
